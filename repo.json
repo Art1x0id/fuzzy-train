@@ -1,0 +1,17 @@
+{
+ "name": "AlwaysHomeBar",
+ "description": "Белая полоска для iPhone 13",
+ "icon": "icon.png",
+ "packages": [
+  {
+   "id": "local.artem.alwayshomebar",
+   "name": "AlwaysHomeBar",
+   "version": "4.0.0",
+   "section": "Appearance",
+   "only": "bar",
+   "description": "Отдельная белая полоска 134 × 5 pt. Экспериментальная версия для JinSB. Проверьте журнал после включения.",
+   "file": "packages/local.artem.alwayshomebar-4.0.0.json",
+   "sha256": "1731ec71b6798d47fdaa57df33746137076fffafb225afceacd254fddf7e8494"
+  }
+ ]
+}
